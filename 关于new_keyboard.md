@@ -1,0 +1,1 @@
+在autostart的基础上增加了keyborad
